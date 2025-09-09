@@ -20,7 +20,7 @@ def check_pytorch():
     else:
         print("WARNING: CUDA not available!")
     print()
-
+ 
 def setup_directories():
     """Create Vast.ai recommended directory structure"""
     print("=== Setting up Vast.ai Directory Structure ===")
